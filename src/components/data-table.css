@@ -1,0 +1,35 @@
+.stickyBorderRight::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  border-right: 1px solid #e7e7e7;
+}
+
+.dark .stickyBorderRight::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  border-right: 1px solid #1e293b;
+}
+
+.stickyBorderBottom::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.dark .stickyBorderBottom::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 1px solid #1e293b;
+}
